@@ -600,7 +600,7 @@ $('clearConfirm').addEventListener('click',async()=>{
 // ---------- branch chip ----------
 async function loadBranch() {
   const d = await api.get('/api/health');
-  $('appVersion').textContent = d.ok && d.version ? 'v'+d.version : '';
+  $('appVersion').textContent = d.ok && d.version ? 'V' + d.version.split('.')[0] + (d.revision ? '-' + d.revision.slice(0, 7) : '') : '';
   $('branchChip').textContent = '📍 สาขา: ' + ((d.ok && d.branch) ? d.branch : '—');
 }
 

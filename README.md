@@ -4,6 +4,14 @@
 
 คู่มือติดตั้งเครื่องใหม่และใช้งานตั้งแต่เริ่มต้น: [web/manual.html](web/manual.html) และ [คู่มือ PDF](web/manual.pdf) เปิดได้จากหน้า ตั้งค่า → คู่มือติดตั้งและใช้งาน / ดาวน์โหลดคู่มือ PDF
 
+## ติดตั้งเครื่องใหม่ผ่าน Terminal (one-liner)
+
+เปิด PowerShell วางคำสั่งเดียวนี้ แล้วทำตามเมนูที่เด้งขึ้นมา — ติดตั้ง Git → Node.js 22 LTS → โคลนลง `C:\label-pro-max-local` → เริ่มโปรแกรม ไม่ต้องติดตั้ง Git/Node.js เองก่อน และไม่ต้องล็อกอิน GitHub เมนู: กด ↑ ↓ เลือก Enter ตกลง หรือกด 1–4 ลัดไปข้อนั้น Esc ออก
+
+```powershell
+Set-ExecutionPolicy Bypass -Scope Process -Force; irm https://raw.githubusercontent.com/JesusCryz/label-pro-max-local/main/scripts/install-menu.ps1 | iex
+```
+
 ## เปิดใช้งานจากโปรเจคที่ clone มา
 
 1. ดับเบิลคลิก **start-label-pro-max-local.vbs** ในโฟลเดอร์โปรเจค หรือสร้าง shortcut ของไฟล์นี้ไว้บน Desktop
@@ -27,9 +35,9 @@ start-label-pro-max-local.bat ส่งต่อไปตัวเปิด VBS 
 - หน้าคิวเลือกงานล้มเหลวทีละรายการ หรือเลือกทั้งหมดรวมงานที่เก่ากว่า 50 รายการล่าสุด แล้วกดล้างและยืนยัน ระบบลบเฉพาะงานสถานะ failed
 - แดชบอร์ดจำนวนใบส่งพิมพ์สำเร็จทั้งหมดรวม copies ของทุกงานสถานะ done ไม่ใช่จำนวนงาน และไม่เปลี่ยนเมื่อล้างงานล้มเหลว การออกกระดาษจริงต้องตรวจที่เครื่องพิมพ์
 
-## เปลี่ยนชื่อเป็น Label Pro Max Local รุ่น 0.5.0
+## เปลี่ยนชื่อเป็น Label Pro Max Local รุ่น V5
 
-repo โค้ดใหม่: https://github.com/MrkTHixi/label-pro-max-local และ repo สำรองใหม่: https://github.com/MrkTHixi/label-pro-max-local-backups ทางลัดใช้ชื่อ Label Pro Max Local ตัวเปิดหลักคือ start-label-pro-max-local.vbs และ stop-label-pro-max-local.vbs ตัวเปิด VBS ชื่อเก่ายังใช้งานได้เพื่อรองรับเครื่องเดิม
+repo โค้ดใหม่: https://github.com/JesusCryz/label-pro-max-local และ repo สำรองใหม่: https://github.com/JesusCryz/label-pro-max-local-backups ทางลัดใช้ชื่อ Label Pro Max Local ตัวเปิดหลักคือ start-label-pro-max-local.vbs และ stop-label-pro-max-local.vbs ตัวเปิด VBS ชื่อเก่ายังใช้งานได้เพื่อรองรับเครื่องเดิม
 
 ไฟล์สำรองใหม่ใช้ชื่อ label-pro-max-local-* ส่วนไฟล์สำรองเดิมยังอ่านและกู้คืนได้ ฐานข้อมูล data/labelpro.db และตัวแปร LABELPRO_* คงชื่อภายในเพื่อรักษาข้อมูลและการตั้งค่าเดิม ไม่มีการสร้างฐานข้อมูลว่างแทนข้อมูลสาขา
 

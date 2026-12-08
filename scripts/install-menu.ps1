@@ -3,7 +3,7 @@
   Label Pro Max Local — ตัวติดตั้งแบบ one-liner v3.0 (โฉมใหม่ · เมนู interactive กดลูกศรเลือก)
 
   วิธีใช้: เปิด PowerShell บนเครื่องใหม่ แล้ววางคำสั่งเดียวนี้:
-    Set-ExecutionPolicy Bypass -Scope Process -Force; irm https://raw.githubusercontent.com/MrkTHixi/label-pro-max-local/main/scripts/install-menu.ps1 | iex
+    Set-ExecutionPolicy Bypass -Scope Process -Force; irm https://raw.githubusercontent.com/JesusCryz/label-pro-max-local/main/scripts/install-menu.ps1 | iex
 
   เมนูจะพาไล่สเต็ป: ติดตั้ง Git -> ติดตั้ง Node.js -> โคลนลง C:\ -> เริ่มโปรแกรม
 
@@ -16,7 +16,7 @@
 
 $LPM = @{
     Version = 'v3.0'
-    RepoUrl = 'https://github.com/MrkTHixi/label-pro-max-local.git'
+    RepoUrl = 'https://github.com/JesusCryz/label-pro-max-local.git'
     Branch  = 'main'
     AppDir  = 'C:\label-pro-max-local'
     Credit  = 'Developed by Mangkorn.dev@gmail.com'
