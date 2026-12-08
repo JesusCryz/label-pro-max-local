@@ -195,3 +195,5 @@ td{padding:12px 16px; border-top:1px solid var(--line); vertical-align:top}
   .top-actions .btn{padding:9px 13px;font-size:13px}
   .wrap{padding:16px 14px 50px}
 }
+.warn-import{background:#FDECEA;border:2px solid #D32F2F;color:#B71C1C;font-size:18px;font-weight:700;text-align:center;border-radius:12px;padding:12px 16px;margin:14px 0}
+.warn-import span{display:block;font-size:14px;font-weight:400;margin-top:4px}
