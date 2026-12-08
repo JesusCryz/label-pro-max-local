@@ -163,6 +163,7 @@ td{padding:12px 16px; border-top:1px solid var(--line); vertical-align:top}
 .foot-note{margin-top:26px; background:#fff; border:1.5px dashed var(--accent); border-radius:12px; padding:16px 20px; font-size:13.5px; color:var(--coffee)}
 .foot-note b{font-family:'Prompt',sans-serif}
 .btnrow{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.btnrow .btn{flex:1 1 0; min-width:160px; justify-content:center; text-align:center}
 .status-box{margin-top:14px; border-radius:12px; padding:12px 16px; font-size:13.5px}
 .status-box.muted{background:#f3ede2; color:var(--muted)}
 .status-box.ok{background:var(--green-bg); color:var(--green)}
