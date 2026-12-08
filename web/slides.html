@@ -66,13 +66,12 @@
       .slide {
         position: absolute; inset: 0;
         display: block;
-        padding: 28px clamp(16px, 4vw, 56px) 96px;
+        padding: 28px clamp(16px, 4vw, 56px) calc(var(--controls-h, 96px) + 28px);
         transform: translateX(104%);
         transition: transform 0.55s ease;
         overflow-y: auto;
         pointer-events: none;
       }
-      @media (max-width: 640px) { .slide { padding-bottom: 132px; } }
       .slide.active {
         transform: translateX(0);
         z-index: 2;
@@ -1003,6 +1002,20 @@
         var prevBtn = document.getElementById("prevBtn");
         var nextBtn = document.getElementById("nextBtn");
         var current = 0;
+
+        /* Keep slide content clear of the fixed bottom controls bar:
+           reserve bottom space equal to the bar's real height (the dots
+           wrap taller on narrow phone screens). */
+        var controlsEl = document.querySelector(".controls");
+        function syncControlsH() {
+          if (controlsEl) {
+            document.documentElement.style.setProperty("--controls-h", controlsEl.offsetHeight + "px");
+          }
+        }
+        syncControlsH();
+        window.addEventListener("resize", syncControlsH);
+        window.addEventListener("orientationchange", syncControlsH);
+        if (document.fonts && document.fonts.ready) { document.fonts.ready.then(syncControlsH); }
 
         slides.forEach(function (_, i) {
           var b = document.createElement("button");
