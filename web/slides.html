@@ -494,33 +494,9 @@
 
     <main class="deck" id="deck">
 
-      <!-- 1 · ปก -->
-      <section class="slide active" aria-label="ปก">
-        <div class="slide-inner cover">
-          <div class="brandbar rise" style="--d:0">
-            <span class="dot">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
-            </span>
-            Label Pro Max Local · V5
-          </div>
-          <h1 class="rise" style="--d:1">พิมพ์ฉลากพัสดุ<br />ง่าย ๆ ใน <span class="hl">3 ขั้นตอน</span></h1>
-          <p class="sub rise" style="--d:2">ระบบพิมพ์ฉลากที่อยู่ภาษาไทยบน Windows — ค้นหาชื่อลูกค้า ดับเบิลคลิก แล้วสั่งพิมพ์ ฉลากขนาด 100 × 150 มม. ออกทางเครื่องพิมพ์ทันที ไม่ต้องพิมพ์ที่อยู่ซ้ำทุกครั้ง</p>
-          <div class="printer-wrap" aria-hidden="true">
-            <div class="printer"><span class="light"></span></div>
-            <div class="mini-label">
-              <div class="stars">**** มีเอกสารค่ะ ****</div>
-              <div>ผู้ส่ง: บริษัท สักทรัพย์ไม้ จำกัด<br />เบอร์โทร 095-000-0000</div>
-              <hr />
-              <div class="to">ผู้รับ</div>
-              <div class="name">บ้านคุณคนสวย</div>
-              <div style="text-align:center">67/76 ตำบล อำเภอ จังหวัด 12345<br />ติดต่อ: คุณคนสวย โทร 095-000-0000</div>
-            </div>
-          </div>
-        </div>
-      </section>
 
       <!-- ติดตั้ง 1 · กดปุ่ม Start -->
-      <section class="slide" aria-label="ติดตั้งขั้นตอนที่ 1 กดปุ่ม Start บนแป้นพิมพ์">
+      <section class="slide active" aria-label="ติดตั้งขั้นตอนที่ 1 กดปุ่ม Start บนแป้นพิมพ์">
         <div class="slide-inner">
           <p class="kicker rise" style="--d:0">ติดตั้งโปรแกรม · ขั้นตอนที่ 1 จาก 4</p>
           <h2 class="slide-title rise" style="--d:1">กดปุ่ม Start บนแป้นพิมพ์</h2>
@@ -624,7 +600,32 @@
             </ul>
           </div>
         </div>
+      </sec      <!-- 1 · ปก -->
+      <section class="slide" aria-label="ปก">
+        <div class="slide-inner cover">
+          <div class="brandbar rise" style="--d:0">
+            <span class="dot">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8" rx="1"/></svg>
+            </span>
+            Label Pro Max Local · V5
+          </div>
+          <h1 class="rise" style="--d:1">พิมพ์ฉลากพัสดุ<br />ง่าย ๆ ใน <span class="hl">3 ขั้นตอน</span></h1>
+          <p class="sub rise" style="--d:2">ระบบพิมพ์ฉลากที่อยู่ภาษาไทยบน Windows — ค้นหาชื่อลูกค้า ดับเบิลคลิก แล้วสั่งพิมพ์ ฉลากขนาด 100 × 150 มม. ออกทางเครื่องพิมพ์ทันที ไม่ต้องพิมพ์ที่อยู่ซ้ำทุกครั้ง</p>
+          <div class="printer-wrap" aria-hidden="true">
+            <div class="printer"><span class="light"></span></div>
+            <div class="mini-label">
+              <div class="stars">**** มีเอกสารค่ะ ****</div>
+              <div>ผู้ส่ง: บริษัท สักทรัพย์ไม้ จำกัด<br />เบอร์โทร 095-000-0000</div>
+              <hr />
+              <div class="to">ผู้รับ</div>
+              <div class="name">บ้านคุณคนสวย</div>
+              <div style="text-align:center">67/76 ตำบล อำเภอ จังหวัด 12345<br />ติดต่อ: คุณคนสวย โทร 095-000-0000</div>
+            </div>
+          </div>
+        </div>
       </section>
+
+tion>
 
       <!-- 2 · งานประจำวัน 3 ขั้นตอน (ทำใหม่) -->
       <section class="slide" aria-label="งานประจำวัน 3 ขั้นตอน">
@@ -965,9 +966,9 @@
         function startAnims() {
           clearTimers();
           var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-          /* Slide: type "Windows PowerShell" (index 2) */
+          /* Slide: type "Windows PowerShell" (index 1) */
           var typeEl = document.getElementById("typeText");
-          if (current === 2 && typeEl) {
+          if (current === 1 && typeEl) {
             var word = "Windows PowerShell";
             var result = document.getElementById("psResult");
             var enterKey = document.getElementById("enterKey");
@@ -989,9 +990,9 @@
             later(function () { enterKey.classList.add("pressed"); }, typedAt + 900);
             later(function () { enterKey.classList.remove("pressed"); }, typedAt + 1300);
           }
-          /* Slide: paste into PowerShell (index 3) */
+          /* Slide: paste into PowerShell (index 2) */
           var termCmd = document.getElementById("termCmd");
-          if (current === 3 && termCmd) {
+          if (current === 2 && termCmd) {
             var cmd = document.getElementById("installCmdText").textContent;
             var termOk = document.getElementById("termOk");
             var pasteKey = document.getElementById("pasteKey");
