@@ -113,6 +113,7 @@ body{font-family:'Sarabun',system-ui,sans-serif; background:var(--bg); color:var
 .modal-body h4{font-family:'Prompt',sans-serif; font-size:14px; margin:16px 0 10px; color:var(--coffee)}
 .modal-body h4:first-child{margin-top:0}
 .msgbtns{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+.msgbtn.wide{grid-column:1 / -1}
 .msgbtn{border:2px solid var(--line); background:#fff; border-radius:12px; padding:14px; font-family:'Prompt',sans-serif; font-size:15px; font-weight:600; cursor:pointer; color:var(--ink)}
 .msgbtn.sel{border-color:var(--coffee); background:var(--coffee); color:#fff}
 .msgbtn small{display:block; font-family:'Sarabun',sans-serif; font-weight:400; font-size:12px; opacity:.75; margin-top:2px}

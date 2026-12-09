@@ -1,15 +1,19 @@
 const escapeHtml = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[ch]));
 const paragraph = (value, cls = '') => value ? `<p class="${cls}">${escapeHtml(value)}</p>` : '';
 export function labelMarkup(job = {}, sender = job) {
-  const message = `**** ${job.message || 'มีเอกสารค่ะ'} ****`;
-  return `<article class="label"><div class="label-frame"><div class="label-message">${escapeHtml(message)}</div>
+  const rawMessage = job.message || 'มีเอกสารค่ะ';
+  // ข้อความหลายบรรทัด (เช่น ปุ่ม "ห้ามโยนสินค้า") แต่ละบรรทัดมีเครื่องหมายของตัวเองอยู่แล้ว ใช้ตามนั้นเลย
+  const message = rawMessage.includes('\n') ? rawMessage.split('\n').map((line) => line.trim()).join('\n') : `**** ${rawMessage} ****`;
+  // ข้อความยาว (เช่น ปุ่ม "ห้ามโยนสินค้า") ย่อตัวอักษรลงเฉพาะข้อความนี้ ข้อความสั้นอื่นคงขนาดเดิม
+  const msgClass = rawMessage.length > 20 ? 'label-message small' : 'label-message';
+  return `<article class="label"><div class="label-frame"><div class="${msgClass}">${escapeHtml(message)}</div>
     <div class="label-main"><div class="label-content">
       ${paragraph('ผู้ส่ง: ' + (sender.sender_name || '-'), 'sender-name')}
       ${paragraph(sender.sender_phone ? 'เบอร์โทร ' + sender.sender_phone : '')}
       ${paragraph(sender.sender_address)}${paragraph(sender.sender_address_extra)}
       <hr><p class="recipient">ผู้รับ</p>${paragraph(job.attention_name || (job.id ? '—' : '— เลือกลูกค้า —'), 'place')}
       ${paragraph(job.address)}${paragraph('ติดต่อ: ' + (job.contact || '-'), 'contact')}
-    </div></div><div class="label-message">${escapeHtml(message)}</div></div></article>`;
+    </div></div><div class="${msgClass}">${escapeHtml(message)}</div></div></article>`;
 }
 export async function fitLabel() {
   await document.fonts.ready;

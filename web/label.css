@@ -8,6 +8,7 @@ html,body{margin:0;padding:0;background:white;color:black;font-family:LabelThai,
 .label{width:100mm;height:150mm;padding:5mm}
 .label-frame{height:100%;border:0.65mm solid black;padding:3mm;display:flex;flex-direction:column;text-align:center}
 .label-message{font-size:18pt;font-weight:700;line-height:1.55;white-space:pre-wrap;overflow-wrap:anywhere}
+.label-message.small{font-size:12pt}
 .label-main{--size:1;font-size:calc(12pt * var(--size));line-height:1.55;margin:2mm 0;min-height:0;flex:1;overflow:hidden}
 .label-main p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
 .label-main .sender-name{font-weight:700}
